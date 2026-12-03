@@ -336,6 +336,30 @@ a:hover { opacity: 0.6; text-decoration: underline; }
     width: 100%; height: 100%;
     border-radius: 0;
 }
+.video-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    background: var(--paper-mid);
+    border: 1px solid var(--warm-border);
+    border-radius: 3px;
+    padding: 14px 18px;
+    margin-bottom: 25px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: all 0.2s ease;
+}
+.video-link:hover { border-color: var(--ink); text-decoration: none; }
+.video-link-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--mid);
+}
+.video-link-title { flex: 1; font-size: 1rem; }
+.video-link-arrow { font-family: 'Space Mono', monospace; color: var(--mid); }
 
 /* ─────────────────────────────────────────
    HEADER INTRO
@@ -898,9 +922,11 @@ footer p:last-child { margin-bottom: 0; }
 
 <!-- VIDEO -->
 <section id="videos-section">
-    <div class="video-container">
-        <iframe src="https://player.vimeo.com/video/1160169493" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-    </div>
+    <a href="https://vimeo.com/1252332793" class="video-link" target="_blank" rel="noopener">
+        <span class="video-link-label">Film</span>
+        <span class="video-link-title">Watch Embodied Without a Body on Vimeo</span>
+        <span class="video-link-arrow">↗</span>
+    </a>
 </section>
 
 <!-- INTRO -->
